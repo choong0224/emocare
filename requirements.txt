@@ -1,0 +1,43 @@
+# EmoCare - Emotional-Aware Chatbot Dependencies
+# =============================================
+# 安裝方式: pip install -r requirements.txt
+
+# ==================== 核心套件 (必須) ====================
+flask>=3.0.0
+flask-cors>=4.0.0
+flask-sqlalchemy>=3.1.0
+flask-login>=0.6.3
+streamlit>=1.29.0
+requests>=2.31.0
+gunicorn>=21.2.0
+
+# ==================== 資料庫和安全 ====================
+SQLAlchemy>=2.0.0
+bcrypt>=4.1.0
+python-dotenv>=1.0.0
+
+# ==================== 電腦視覺 (人臉檢測) ====================
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# ==================== NLP 基礎 ====================
+nltk>=3.8.0
+
+# ==================== 語音功能 (TTS) ====================
+gTTS>=2.4.0
+SpeechRecognition>=3.10.0
+# 注意: PyAudio 在 Windows 上需要特殊安裝，暫時移除
+# 如需語音輸入，請手動安裝: pip install PyAudio
+
+# ==================== 可選：深度學習情緒識別 ====================
+# 以下套件較大，如需更準確的情緒識別可安裝
+# 取消註釋後執行: pip install -r requirements.txt
+
+# TensorFlow 用於面部情緒識別 (FER)
+# tensorflow>=2.13.0
+# fer>=22.5.0
+
+# Transformers 用於文本情緒識別
+# torch>=2.0.0
+# transformers>=4.30.0
